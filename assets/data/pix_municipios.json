@@ -1,0 +1,1123 @@
+{
+  "gerado_em": "2026-12-12T07:39:07.926088+00:00",
+  "fonte": "BACEN Olinda API — Pix_DadosAbertos / TransacoesPixPorMunicipio",
+  "metodologia": "Ordenado por valor pago por pessoas físicas (VL_PagadorPF desc). Não é o dataset completo (~5.570 municípios) — a API não pagina além de 1000 linhas — mas é seguro para o top 10/15 cidades, dado que as maiores dominam todas as colunas de valor simultaneamente. A agregação por estado é a soma das cidades desse estado presentes na amostra — estados pequenos podem aparecer com amostra_insuficiente.",
+  "anomes": "202612",
+  "ranking": [
+    {
+      "rank": 1,
+      "municipio": "SÃO PAULO",
+      "estado": "SÃO PAULO",
+      "uf": "SP",
+      "regiao": "SUDESTE",
+      "valor_pago": 314633509284.04,
+      "valor_recebido": 332911099844.39
+    },
+    {
+      "rank": 2,
+      "municipio": "RIO DE JANEIRO",
+      "estado": "RIO DE JANEIRO",
+      "uf": "RJ",
+      "regiao": "SUDESTE",
+      "valor_pago": 86993041955.8,
+      "valor_recebido": 82301241797.22
+    },
+    {
+      "rank": 3,
+      "municipio": "BELO HORIZONTE",
+      "estado": "MINAS GERAIS",
+      "uf": "MG",
+      "regiao": "SUDESTE",
+      "valor_pago": 28609873111.47,
+      "valor_recebido": 28704025125.93
+    },
+    {
+      "rank": 4,
+      "municipio": "BRASÍLIA",
+      "estado": "DISTRITO FEDERAL",
+      "uf": "DF",
+      "regiao": "CENTRO-OESTE",
+      "valor_pago": 25824939923.83,
+      "valor_recebido": 30685764149.37
+    },
+    {
+      "rank": 5,
+      "municipio": "CURITIBA",
+      "estado": "PARANÁ",
+      "uf": "PR",
+      "regiao": "SUL",
+      "valor_pago": 25469832772.6,
+      "valor_recebido": 27600495963.43
+    },
+    {
+      "rank": 6,
+      "municipio": "BARUERI",
+      "estado": "SÃO PAULO",
+      "uf": "SP",
+      "regiao": "SUDESTE",
+      "valor_pago": 19655754366.68,
+      "valor_recebido": 14565823959.69
+    },
+    {
+      "rank": 7,
+      "municipio": "PORTO ALEGRE",
+      "estado": "RIO GRANDE DO SUL",
+      "uf": "RS",
+      "regiao": "SUL",
+      "valor_pago": 16616019181.18,
+      "valor_recebido": 16547890759.76
+    },
+    {
+      "rank": 8,
+      "municipio": "FORTALEZA",
+      "estado": "CEARÁ",
+      "uf": "CE",
+      "regiao": "NORDESTE",
+      "valor_pago": 16087494918.05,
+      "valor_recebido": 15315309816.27
+    },
+    {
+      "rank": 9,
+      "municipio": "MANAUS",
+      "estado": "AMAZONAS",
+      "uf": "AM",
+      "regiao": "NORTE",
+      "valor_pago": 13975336860.22,
+      "valor_recebido": 14142149515.6
+    },
+    {
+      "rank": 10,
+      "municipio": "GOIÂNIA",
+      "estado": "GOIÁS",
+      "uf": "GO",
+      "regiao": "CENTRO-OESTE",
+      "valor_pago": 13573886207.88,
+      "valor_recebido": 13800602937.96
+    }
+  ],
+  "estados": [
+    {
+      "uf": "AC",
+      "nome": "Acre",
+      "valor_pago": 2266175555.5,
+      "nivel": 0,
+      "amostra_insuficiente": false,
+      "cidades": [
+        {
+          "municipio": "RIO BRANCO",
+          "valor_pago": 1772866984.53
+        },
+        {
+          "municipio": "CRUZEIRO DO SUL",
+          "valor_pago": 271081559.18
+        },
+        {
+          "municipio": "BRASILÉIA",
+          "valor_pago": 120952036.17
+        },
+        {
+          "municipio": "SENA MADUREIRA",
+          "valor_pago": 101274975.62
+        }
+      ]
+    },
+    {
+      "uf": "AL",
+      "nome": "Alagoas",
+      "valor_pago": 8313135224.68,
+      "nivel": 1,
+      "amostra_insuficiente": false,
+      "cidades": [
+        {
+          "municipio": "MACEIÓ",
+          "valor_pago": 5666228043.73
+        },
+        {
+          "municipio": "ARAPIRACA",
+          "valor_pago": 899680716.25
+        },
+        {
+          "municipio": "CORURIPE",
+          "valor_pago": 475467615.32
+        },
+        {
+          "municipio": "MARECHAL DEODORO",
+          "valor_pago": 232679300.25
+        },
+        {
+          "municipio": "RIO LARGO",
+          "valor_pago": 192432412.73
+        },
+        {
+          "municipio": "PALMEIRA DOS ÍNDIOS",
+          "valor_pago": 153727663.1
+        },
+        {
+          "municipio": "SANTANA DO IPANEMA",
+          "valor_pago": 151302986.69
+        },
+        {
+          "municipio": "SÃO MIGUEL DOS CAMPOS",
+          "valor_pago": 150791816.05
+        }
+      ]
+    },
+    {
+      "uf": "AM",
+      "nome": "Amazonas",
+      "valor_pago": 15435631207.65,
+      "nivel": 1,
+      "amostra_insuficiente": false,
+      "cidades": [
+        {
+          "municipio": "MANAUS",
+          "valor_pago": 13975336860.22
+        },
+        {
+          "municipio": "MANACAPURU",
+          "valor_pago": 235729444.2
+        },
+        {
+          "municipio": "ITACOATIARA",
+          "valor_pago": 221655749.62
+        },
+        {
+          "municipio": "PARINTINS",
+          "valor_pago": 218098867.91
+        },
+        {
+          "municipio": "IRANDUBA",
+          "valor_pago": 167168605.83
+        },
+        {
+          "municipio": "HUMAITÁ",
+          "valor_pago": 161319540.32
+        },
+        {
+          "municipio": "TEFÉ",
+          "valor_pago": 141729858.76
+        },
+        {
+          "municipio": "TABATINGA",
+          "valor_pago": 110459070.62
+        }
+      ]
+    },
+    {
+      "uf": "AP",
+      "nome": "Amapá",
+      "valor_pago": 2722242506.95,
+      "nivel": 0,
+      "amostra_insuficiente": false,
+      "cidades": [
+        {
+          "municipio": "MACAPÁ",
+          "valor_pago": 2071943849.87
+        },
+        {
+          "municipio": "SANTANA",
+          "valor_pago": 433719933.51
+        },
+        {
+          "municipio": "OIAPOQUE",
+          "valor_pago": 109030298.43
+        },
+        {
+          "municipio": "LARANJAL DO JARI",
+          "valor_pago": 107548425.14
+        }
+      ]
+    },
+    {
+      "uf": "BA",
+      "nome": "Bahia",
+      "valor_pago": 37757433096.04,
+      "nivel": 2,
+      "amostra_insuficiente": false,
+      "cidades": [
+        {
+          "municipio": "SALVADOR",
+          "valor_pago": 13047661998.96
+        },
+        {
+          "municipio": "FEIRA DE SANTANA",
+          "valor_pago": 2835217612.98
+        },
+        {
+          "municipio": "LUÍS EDUARDO MAGALHÃES",
+          "valor_pago": 1854947224.85
+        },
+        {
+          "municipio": "CAMAÇARI",
+          "valor_pago": 1811517417.4
+        },
+        {
+          "municipio": "VITÓRIA DA CONQUISTA",
+          "valor_pago": 1455669504.37
+        },
+        {
+          "municipio": "SÃO FRANCISCO DO CONDE",
+          "valor_pago": 1417602944.53
+        },
+        {
+          "municipio": "LAURO DE FREITAS",
+          "valor_pago": 1353564177.78
+        },
+        {
+          "municipio": "JUAZEIRO",
+          "valor_pago": 910405049.72
+        }
+      ]
+    },
+    {
+      "uf": "CE",
+      "nome": "Ceará",
+      "valor_pago": 27487832068.75,
+      "nivel": 2,
+      "amostra_insuficiente": false,
+      "cidades": [
+        {
+          "municipio": "FORTALEZA",
+          "valor_pago": 16087494918.05
+        },
+        {
+          "municipio": "MARACANAÚ",
+          "valor_pago": 1603536572.89
+        },
+        {
+          "municipio": "CAUCAIA",
+          "valor_pago": 1086599915.42
+        },
+        {
+          "municipio": "EUSÉBIO",
+          "valor_pago": 1056422943.03
+        },
+        {
+          "municipio": "JUAZEIRO DO NORTE",
+          "valor_pago": 950399440.71
+        },
+        {
+          "municipio": "SOBRAL",
+          "valor_pago": 642679813.17
+        },
+        {
+          "municipio": "CRATO",
+          "valor_pago": 338707296.2
+        },
+        {
+          "municipio": "HORIZONTE",
+          "valor_pago": 330029211.27
+        }
+      ]
+    },
+    {
+      "uf": "DF",
+      "nome": "Distrito Federal",
+      "valor_pago": 25824939923.83,
+      "nivel": 2,
+      "amostra_insuficiente": false,
+      "cidades": [
+        {
+          "municipio": "BRASÍLIA",
+          "valor_pago": 25824939923.83
+        }
+      ]
+    },
+    {
+      "uf": "ES",
+      "nome": "Espírito Santo",
+      "valor_pago": 19094820931.36,
+      "nivel": 2,
+      "amostra_insuficiente": false,
+      "cidades": [
+        {
+          "municipio": "VITÓRIA",
+          "valor_pago": 4977226304.55
+        },
+        {
+          "municipio": "SERRA",
+          "valor_pago": 3125425051.55
+        },
+        {
+          "municipio": "VILA VELHA",
+          "valor_pago": 2930413470.06
+        },
+        {
+          "municipio": "CARIACICA",
+          "valor_pago": 1791223189.23
+        },
+        {
+          "municipio": "LINHARES",
+          "valor_pago": 1101153689.17
+        },
+        {
+          "municipio": "CACHOEIRO DE ITAPEMIRIM",
+          "valor_pago": 822288814.95
+        },
+        {
+          "municipio": "COLATINA",
+          "valor_pago": 652330369.41
+        },
+        {
+          "municipio": "ARACRUZ",
+          "valor_pago": 564409727.02
+        }
+      ]
+    },
+    {
+      "uf": "GO",
+      "nome": "Goiás",
+      "valor_pago": 35298885407.32,
+      "nivel": 2,
+      "amostra_insuficiente": false,
+      "cidades": [
+        {
+          "municipio": "GOIÂNIA",
+          "valor_pago": 13573886207.88
+        },
+        {
+          "municipio": "APARECIDA DE GOIÂNIA",
+          "valor_pago": 3275344461.21
+        },
+        {
+          "municipio": "ANÁPOLIS",
+          "valor_pago": 3022756359.2
+        },
+        {
+          "municipio": "RIO VERDE",
+          "valor_pago": 2279264238.32
+        },
+        {
+          "municipio": "SENADOR CANEDO",
+          "valor_pago": 826972775.95
+        },
+        {
+          "municipio": "ITUMBIARA",
+          "valor_pago": 818235522.22
+        },
+        {
+          "municipio": "LUZIÂNIA",
+          "valor_pago": 800426526.42
+        },
+        {
+          "municipio": "JATAÍ",
+          "valor_pago": 691911297.16
+        }
+      ]
+    },
+    {
+      "uf": "MA",
+      "nome": "Maranhão",
+      "valor_pago": 14541080663.05,
+      "nivel": 1,
+      "amostra_insuficiente": false,
+      "cidades": [
+        {
+          "municipio": "SÃO LUÍS",
+          "valor_pago": 6182490414.04
+        },
+        {
+          "municipio": "IMPERATRIZ",
+          "valor_pago": 1323415227.81
+        },
+        {
+          "municipio": "BALSAS",
+          "valor_pago": 1252100726.24
+        },
+        {
+          "municipio": "AÇAILÂNDIA",
+          "valor_pago": 574589860.76
+        },
+        {
+          "municipio": "SÃO JOSÉ DE RIBAMAR",
+          "valor_pago": 573627650.85
+        },
+        {
+          "municipio": "TIMON",
+          "valor_pago": 430827209.95
+        },
+        {
+          "municipio": "PAÇO DO LUMIAR",
+          "valor_pago": 400479674.11
+        },
+        {
+          "municipio": "CAXIAS",
+          "valor_pago": 370609540.86
+        }
+      ]
+    },
+    {
+      "uf": "MG",
+      "nome": "Minas Gerais",
+      "valor_pago": 90569025360.75,
+      "nivel": 3,
+      "amostra_insuficiente": false,
+      "cidades": [
+        {
+          "municipio": "BELO HORIZONTE",
+          "valor_pago": 28609873111.47
+        },
+        {
+          "municipio": "UBERLÂNDIA",
+          "valor_pago": 8311734647.63
+        },
+        {
+          "municipio": "CONTAGEM",
+          "valor_pago": 4938293028.76
+        },
+        {
+          "municipio": "BETIM",
+          "valor_pago": 3042325183.07
+        },
+        {
+          "municipio": "UBERABA",
+          "valor_pago": 2463057801.23
+        },
+        {
+          "municipio": "JUIZ DE FORA",
+          "valor_pago": 2235378138.19
+        },
+        {
+          "municipio": "NOVA LIMA",
+          "valor_pago": 1919058280.82
+        },
+        {
+          "municipio": "MONTES CLAROS",
+          "valor_pago": 1673602217.04
+        }
+      ]
+    },
+    {
+      "uf": "MS",
+      "nome": "Mato Grosso do Sul",
+      "valor_pago": 12527030228.32,
+      "nivel": 1,
+      "amostra_insuficiente": false,
+      "cidades": [
+        {
+          "municipio": "CAMPO GRANDE",
+          "valor_pago": 5918365940.2
+        },
+        {
+          "municipio": "DOURADOS",
+          "valor_pago": 1558045847.0
+        },
+        {
+          "municipio": "TRÊS LAGOAS",
+          "valor_pago": 695067884.74
+        },
+        {
+          "municipio": "CORUMBÁ",
+          "valor_pago": 650421120.32
+        },
+        {
+          "municipio": "NAVIRAÍ",
+          "valor_pago": 478322244.35
+        },
+        {
+          "municipio": "PONTA PORÃ",
+          "valor_pago": 459597598.91
+        },
+        {
+          "municipio": "MARACAJU",
+          "valor_pago": 373073648.27
+        },
+        {
+          "municipio": "CHAPADÃO DO SUL",
+          "valor_pago": 268855419.94
+        }
+      ]
+    },
+    {
+      "uf": "MT",
+      "nome": "Mato Grosso",
+      "valor_pago": 24985468452.66,
+      "nivel": 2,
+      "amostra_insuficiente": false,
+      "cidades": [
+        {
+          "municipio": "CUIABÁ",
+          "valor_pago": 7701367633.06
+        },
+        {
+          "municipio": "RONDONÓPOLIS",
+          "valor_pago": 2501201209.45
+        },
+        {
+          "municipio": "SINOP",
+          "valor_pago": 2014007731.01
+        },
+        {
+          "municipio": "SORRISO",
+          "valor_pago": 1635303011.18
+        },
+        {
+          "municipio": "VÁRZEA GRANDE",
+          "valor_pago": 1580055957.56
+        },
+        {
+          "municipio": "LUCAS DO RIO VERDE",
+          "valor_pago": 1214511826.18
+        },
+        {
+          "municipio": "PRIMAVERA DO LESTE",
+          "valor_pago": 1149141614.95
+        },
+        {
+          "municipio": "TANGARÁ DA SERRA",
+          "valor_pago": 751082033.05
+        }
+      ]
+    },
+    {
+      "uf": "PA",
+      "nome": "Pará",
+      "valor_pago": 23729506047.01,
+      "nivel": 2,
+      "amostra_insuficiente": false,
+      "cidades": [
+        {
+          "municipio": "BELÉM",
+          "valor_pago": 6228391909.6
+        },
+        {
+          "municipio": "ANANINDEUA",
+          "valor_pago": 1898333058.52
+        },
+        {
+          "municipio": "MARABÁ",
+          "valor_pago": 1431398271.94
+        },
+        {
+          "municipio": "SANTARÉM",
+          "valor_pago": 1301834923.28
+        },
+        {
+          "municipio": "PARAUAPEBAS",
+          "valor_pago": 1255441410.37
+        },
+        {
+          "municipio": "CASTANHAL",
+          "valor_pago": 818235388.9
+        },
+        {
+          "municipio": "ITAITUBA",
+          "valor_pago": 727729241.55
+        },
+        {
+          "municipio": "BARCARENA",
+          "valor_pago": 671737004.4
+        }
+      ]
+    },
+    {
+      "uf": "PB",
+      "nome": "Paraíba",
+      "valor_pago": 8454528106.71,
+      "nivel": 1,
+      "amostra_insuficiente": false,
+      "cidades": [
+        {
+          "municipio": "JOÃO PESSOA",
+          "valor_pago": 4389015590.3
+        },
+        {
+          "municipio": "CAMPINA GRANDE",
+          "valor_pago": 1601380192.34
+        },
+        {
+          "municipio": "CABEDELO",
+          "valor_pago": 374045138.39
+        },
+        {
+          "municipio": "PATOS",
+          "valor_pago": 338229429.32
+        },
+        {
+          "municipio": "SANTA RITA",
+          "valor_pago": 325824212.72
+        },
+        {
+          "municipio": "BAYEUX",
+          "valor_pago": 268583838.31
+        },
+        {
+          "municipio": "SOUSA",
+          "valor_pago": 205038658.76
+        },
+        {
+          "municipio": "GUARABIRA",
+          "valor_pago": 193784004.59
+        }
+      ]
+    },
+    {
+      "uf": "PE",
+      "nome": "Pernambuco",
+      "valor_pago": 26613516880.19,
+      "nivel": 2,
+      "amostra_insuficiente": false,
+      "cidades": [
+        {
+          "municipio": "RECIFE",
+          "valor_pago": 10626862917.59
+        },
+        {
+          "municipio": "JABOATÃO DOS GUARARAPES",
+          "valor_pago": 2581751485.03
+        },
+        {
+          "municipio": "PETROLINA",
+          "valor_pago": 1762318807.58
+        },
+        {
+          "municipio": "CARUARU",
+          "valor_pago": 1434522135.63
+        },
+        {
+          "municipio": "OLINDA",
+          "valor_pago": 1283611206.65
+        },
+        {
+          "municipio": "PAULISTA",
+          "valor_pago": 977778511.58
+        },
+        {
+          "municipio": "CABO DE SANTO AGOSTINHO",
+          "valor_pago": 951546363.65
+        },
+        {
+          "municipio": "VITÓRIA DE SANTO ANTÃO",
+          "valor_pago": 530534953.77
+        }
+      ]
+    },
+    {
+      "uf": "PI",
+      "nome": "Piauí",
+      "valor_pago": 5723223837.37,
+      "nivel": 1,
+      "amostra_insuficiente": false,
+      "cidades": [
+        {
+          "municipio": "TERESINA",
+          "valor_pago": 4032764984.42
+        },
+        {
+          "municipio": "PARNAÍBA",
+          "valor_pago": 572495830.53
+        },
+        {
+          "municipio": "PICOS",
+          "valor_pago": 307255074.32
+        },
+        {
+          "municipio": "FLORIANO",
+          "valor_pago": 189282300.99
+        },
+        {
+          "municipio": "PIRIPIRI",
+          "valor_pago": 152054922.34
+        },
+        {
+          "municipio": "BOM JESUS",
+          "valor_pago": 149476651.95
+        },
+        {
+          "municipio": "CAMPO MAIOR",
+          "valor_pago": 119786145.49
+        },
+        {
+          "municipio": "SÃO RAIMUNDO NONATO",
+          "valor_pago": 106705537.6
+        }
+      ]
+    },
+    {
+      "uf": "PR",
+      "nome": "Paraná",
+      "valor_pago": 74945602012.68,
+      "nivel": 3,
+      "amostra_insuficiente": false,
+      "cidades": [
+        {
+          "municipio": "CURITIBA",
+          "valor_pago": 25469832772.6
+        },
+        {
+          "municipio": "LONDRINA",
+          "valor_pago": 7492432589.42
+        },
+        {
+          "municipio": "MARINGÁ",
+          "valor_pago": 4723041062.12
+        },
+        {
+          "municipio": "CASCAVEL",
+          "valor_pago": 3789944436.85
+        },
+        {
+          "municipio": "CAMPO MOURÃO",
+          "valor_pago": 2932631926.5
+        },
+        {
+          "municipio": "SÃO JOSÉ DOS PINHAIS",
+          "valor_pago": 2757665928.87
+        },
+        {
+          "municipio": "FOZ DO IGUAÇU",
+          "valor_pago": 1919676299.49
+        },
+        {
+          "municipio": "PONTA GROSSA",
+          "valor_pago": 1865795855.53
+        }
+      ]
+    },
+    {
+      "uf": "RJ",
+      "nome": "Rio de Janeiro",
+      "valor_pago": 120671666071.59,
+      "nivel": 3,
+      "amostra_insuficiente": false,
+      "cidades": [
+        {
+          "municipio": "RIO DE JANEIRO",
+          "valor_pago": 86993041955.8
+        },
+        {
+          "municipio": "DUQUE DE CAXIAS",
+          "valor_pago": 3576314067.21
+        },
+        {
+          "municipio": "NITERÓI",
+          "valor_pago": 3285551351.53
+        },
+        {
+          "municipio": "NOVA IGUAÇU",
+          "valor_pago": 2620049851.21
+        },
+        {
+          "municipio": "SÃO GONÇALO",
+          "valor_pago": 2543267864.05
+        },
+        {
+          "municipio": "CAMPOS DOS GOYTACAZES",
+          "valor_pago": 1578935082.7
+        },
+        {
+          "municipio": "SÃO JOÃO DE MERITI",
+          "valor_pago": 1324084934.8
+        },
+        {
+          "municipio": "MACAÉ",
+          "valor_pago": 1270899850.77
+        }
+      ]
+    },
+    {
+      "uf": "RN",
+      "nome": "Rio Grande do Norte",
+      "valor_pago": 7980728709.26,
+      "nivel": 1,
+      "amostra_insuficiente": false,
+      "cidades": [
+        {
+          "municipio": "NATAL",
+          "valor_pago": 3975015493.91
+        },
+        {
+          "municipio": "MOSSORÓ",
+          "valor_pago": 1392427653.46
+        },
+        {
+          "municipio": "PARNAMIRIM",
+          "valor_pago": 1164180416.06
+        },
+        {
+          "municipio": "SÃO GONÇALO DO AMARANTE",
+          "valor_pago": 258008842.97
+        },
+        {
+          "municipio": "CAICÓ",
+          "valor_pago": 205985310.09
+        },
+        {
+          "municipio": "MACAÍBA",
+          "valor_pago": 180801309.89
+        },
+        {
+          "municipio": "SÃO JOSÉ DE MIPIBU",
+          "valor_pago": 164537183.82
+        },
+        {
+          "municipio": "CEARÁ-MIRIM",
+          "valor_pago": 147626189.46
+        }
+      ]
+    },
+    {
+      "uf": "RO",
+      "nome": "Rondônia",
+      "valor_pago": 6434130684.43,
+      "nivel": 1,
+      "amostra_insuficiente": false,
+      "cidades": [
+        {
+          "municipio": "PORTO VELHO",
+          "valor_pago": 2648224766.25
+        },
+        {
+          "municipio": "JI-PARANÁ",
+          "valor_pago": 730649698.64
+        },
+        {
+          "municipio": "ARIQUEMES",
+          "valor_pago": 554314351.87
+        },
+        {
+          "municipio": "VILHENA",
+          "valor_pago": 506730140.79
+        },
+        {
+          "municipio": "CACOAL",
+          "valor_pago": 436560704.64
+        },
+        {
+          "municipio": "JARU",
+          "valor_pago": 304040194.07
+        },
+        {
+          "municipio": "ROLIM DE MOURA",
+          "valor_pago": 262869571.53
+        },
+        {
+          "municipio": "PIMENTA BUENO",
+          "valor_pago": 195389749.11
+        }
+      ]
+    },
+    {
+      "uf": "RR",
+      "nome": "Roraima",
+      "valor_pago": 2832036905.28,
+      "nivel": 0,
+      "amostra_insuficiente": false,
+      "cidades": [
+        {
+          "municipio": "BOA VISTA",
+          "valor_pago": 2315722319.56
+        },
+        {
+          "municipio": "PACARAIMA",
+          "valor_pago": 516314585.72
+        }
+      ]
+    },
+    {
+      "uf": "RS",
+      "nome": "Rio Grande do Sul",
+      "valor_pago": 51426237546.4,
+      "nivel": 2,
+      "amostra_insuficiente": false,
+      "cidades": [
+        {
+          "municipio": "PORTO ALEGRE",
+          "valor_pago": 16616019181.18
+        },
+        {
+          "municipio": "CAXIAS DO SUL",
+          "valor_pago": 3300891388.5
+        },
+        {
+          "municipio": "PASSO FUNDO",
+          "valor_pago": 1891112088.35
+        },
+        {
+          "municipio": "CANOAS",
+          "valor_pago": 1752424716.71
+        },
+        {
+          "municipio": "SANTA MARIA",
+          "valor_pago": 1487050804.26
+        },
+        {
+          "municipio": "NOVO HAMBURGO",
+          "valor_pago": 1475029826.37
+        },
+        {
+          "municipio": "PELOTAS",
+          "valor_pago": 1308840609.12
+        },
+        {
+          "municipio": "CACHOEIRINHA",
+          "valor_pago": 1299276707.86
+        }
+      ]
+    },
+    {
+      "uf": "SC",
+      "nome": "Santa Catarina",
+      "valor_pago": 59461821778.63,
+      "nivel": 2,
+      "amostra_insuficiente": false,
+      "cidades": [
+        {
+          "municipio": "ITAJAÍ",
+          "valor_pago": 10647690834.87
+        },
+        {
+          "municipio": "JOINVILLE",
+          "valor_pago": 8367708323.58
+        },
+        {
+          "municipio": "FLORIANÓPOLIS",
+          "valor_pago": 5958569139.39
+        },
+        {
+          "municipio": "BLUMENAU",
+          "valor_pago": 3180406616.15
+        },
+        {
+          "municipio": "CHAPECÓ",
+          "valor_pago": 2898651545.29
+        },
+        {
+          "municipio": "GASPAR",
+          "valor_pago": 2692278743.02
+        },
+        {
+          "municipio": "CRICIÚMA",
+          "valor_pago": 2394591996.68
+        },
+        {
+          "municipio": "SÃO JOSÉ",
+          "valor_pago": 2130511826.61
+        }
+      ]
+    },
+    {
+      "uf": "SE",
+      "nome": "Sergipe",
+      "valor_pago": 5598870154.73,
+      "nivel": 1,
+      "amostra_insuficiente": false,
+      "cidades": [
+        {
+          "municipio": "ARACAJU",
+          "valor_pago": 3204754097.76
+        },
+        {
+          "municipio": "NOSSA SENHORA DO SOCORRO",
+          "valor_pago": 594294786.41
+        },
+        {
+          "municipio": "ITABAIANA",
+          "valor_pago": 357504660.61
+        },
+        {
+          "municipio": "LAGARTO",
+          "valor_pago": 310627651.65
+        },
+        {
+          "municipio": "SÃO CRISTÓVÃO",
+          "valor_pago": 225418215.62
+        },
+        {
+          "municipio": "ESTÂNCIA",
+          "valor_pago": 207044842.08
+        },
+        {
+          "municipio": "NOSSA SENHORA DA GLÓRIA",
+          "valor_pago": 190318285.31
+        },
+        {
+          "municipio": "BARRA DOS COQUEIROS",
+          "valor_pago": 181205096.29
+        }
+      ]
+    },
+    {
+      "uf": "SP",
+      "nome": "São Paulo",
+      "valor_pago": 504519815077.88,
+      "nivel": 4,
+      "amostra_insuficiente": false,
+      "cidades": [
+        {
+          "municipio": "SÃO PAULO",
+          "valor_pago": 314633509284.04
+        },
+        {
+          "municipio": "BARUERI",
+          "valor_pago": 19655754366.68
+        },
+        {
+          "municipio": "OSASCO",
+          "valor_pago": 10945307914.14
+        },
+        {
+          "municipio": "CAMPINAS",
+          "valor_pago": 8921339761.21
+        },
+        {
+          "municipio": "GUARULHOS",
+          "valor_pago": 8246440021.36
+        },
+        {
+          "municipio": "RIBEIRÃO PRETO",
+          "valor_pago": 6128555963.51
+        },
+        {
+          "municipio": "SÃO BERNARDO DO CAMPO",
+          "valor_pago": 5969758872.94
+        },
+        {
+          "municipio": "SANTOS",
+          "valor_pago": 4308183613.07
+        }
+      ]
+    },
+    {
+      "uf": "TO",
+      "nome": "Tocantins",
+      "valor_pago": 5671543463.98,
+      "nivel": 1,
+      "amostra_insuficiente": false,
+      "cidades": [
+        {
+          "municipio": "PALMAS",
+          "valor_pago": 3006027577.23
+        },
+        {
+          "municipio": "ARAGUAÍNA",
+          "valor_pago": 1097914391.28
+        },
+        {
+          "municipio": "GURUPI",
+          "valor_pago": 562202858.58
+        },
+        {
+          "municipio": "PARAÍSO DO TOCANTINS",
+          "valor_pago": 297119439.3
+        },
+        {
+          "municipio": "PORTO NACIONAL",
+          "valor_pago": 292885870.48
+        },
+        {
+          "municipio": "COLINAS DO TOCANTINS",
+          "valor_pago": 204990760.17
+        },
+        {
+          "municipio": "GUARAÍ",
+          "valor_pago": 106171678.59
+        },
+        {
+          "municipio": "ARAGUATINS",
+          "valor_pago": 104230888.35
+        }
+      ]
+    }
+  ]
+}

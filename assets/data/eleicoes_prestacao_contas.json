@@ -1,0 +1,23 @@
+{
+  "gerado_em": "2026-12-12T07:33:48.470660+00:00",
+  "metodologia": "Soma as receitas declaradas (doações, recursos próprios, Fundo Eleitoral/partidário) e as despesas contratadas de cada candidato a presidente ou governador — fonte: TSE, Portal de Dados Abertos, dataset Prestação de Contas Eleitorais. Usa 'despesas contratadas' porque o arquivo de despesas pagas do TSE não identifica o candidato. Os valores são cumulativos e crescem a cada relatório financeiro enviado durante a campanha.",
+  "disclaimer": "Valores autodeclarados pela própria campanha, ainda sem julgamento das contas pela Justiça Eleitoral. O TSE republica os relatórios financeiros ao longo da campanha, então o total sobe com o tempo — o retrato é da última coleta, não o gasto final (prestação parcial até 2026-09-13, final até 2026-11-03). O confronto doador × Receita Federal usa o nome que o próprio TSE publica para o CPF/CNPJ ao lado do declarado pela campanha; divergência aqui indica cadastro desatualizado ou grafia diferente, não irregularidade.",
+  "fontes": [
+    {
+      "label": "TSE · Portal de Dados Abertos — Prestação de Contas Eleitorais",
+      "url": "https://dadosabertos.tse.jus.br/group/prestacao-de-contas-eleitorais"
+    }
+  ],
+  "ano": 2026,
+  "prazo_parcial": "2026-09-13",
+  "prazo_final": "2026-11-03",
+  "n_candidatos": 0,
+  "n_com_receita": 0,
+  "total_divergencias": 0,
+  "candidatos": [],
+  "top_arrecadadores": [],
+  "top_gastadores": [],
+  "despesas_categorias": [],
+  "top_fornecedores": [],
+  "nota_fornecedores": "O ranking de fornecedores agrega por CNPJ e considera apenas pessoa jurídica. Fornecedor pessoa física não é destacado nominalmente pelo painel — não é figura pública —, mas seu valor segue contado nos totais por candidato e por categoria."
+}

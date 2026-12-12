@@ -1,0 +1,214 @@
+{
+  "gerado_em": "2026-12-12T07:45:50.291446+00:00",
+  "metodologia": {
+    "job_score": "PERCENT_RANK() sobre menções de skill na semana mais recente de vagas coletadas (Gupy, Greenhouse, Lever, Ashby, InHire e API BR)",
+    "github_score": "PERCENT_RANK() sobre repositórios novos (topic search) desde 1º de janeiro do ano vigente",
+    "pypi_score": "PERCENT_RANK() sobre downloads/mês (PyPI Stats)",
+    "total_score": "job_score*0.5 + github_score*0.25 + pypi_score*0.25",
+    "quadrantes": {
+      "Adopt": ">=75",
+      "Trial": ">=50",
+      "Assess": ">=25",
+      "Hold": "<25"
+    }
+  },
+  "janelas": {
+    "jobs_semana": "2026-W40",
+    "github_mes": "2026-12",
+    "pypi_mes": "2026-12"
+  },
+  "tools": [
+    {
+      "tool": "apache-spark",
+      "category": "processamento",
+      "job_mentions": 108.0,
+      "new_repos_ytd": 1415,
+      "downloads_last_month": 48233884.0,
+      "job_score": 100.0,
+      "github_score": 53.3,
+      "pypi_score": 86.7,
+      "total_score": 85.0,
+      "quadrant": "Adopt"
+    },
+    {
+      "tool": "dbt",
+      "category": "transformação",
+      "job_mentions": 30.0,
+      "new_repos_ytd": 5321,
+      "downloads_last_month": 25062409.0,
+      "job_score": 80.0,
+      "github_score": 86.7,
+      "pypi_score": 80.0,
+      "total_score": 81.7,
+      "quadrant": "Adopt"
+    },
+    {
+      "tool": "apache-airflow",
+      "category": "orquestração",
+      "job_mentions": 77.0,
+      "new_repos_ytd": 3014,
+      "downloads_last_month": 5463850.0,
+      "job_score": 86.7,
+      "github_score": 66.7,
+      "pypi_score": 40.0,
+      "total_score": 70.0,
+      "quadrant": "Trial"
+    },
+    {
+      "tool": "databricks",
+      "category": "plataforma",
+      "job_mentions": 96.0,
+      "new_repos_ytd": 3729,
+      "downloads_last_month": 0.0,
+      "job_score": 93.3,
+      "github_score": 80.0,
+      "pypi_score": 0.0,
+      "total_score": 66.7,
+      "quadrant": "Trial"
+    },
+    {
+      "tool": "mlflow",
+      "category": "mlops",
+      "job_mentions": 10.0,
+      "new_repos_ytd": 3433,
+      "downloads_last_month": 24485617.0,
+      "job_score": 60.0,
+      "github_score": 73.3,
+      "pypi_score": 73.3,
+      "total_score": 66.7,
+      "quadrant": "Trial"
+    },
+    {
+      "tool": "apache-kafka",
+      "category": "streaming",
+      "job_mentions": 24.0,
+      "new_repos_ytd": 7369,
+      "downloads_last_month": 0.0,
+      "job_score": 66.7,
+      "github_score": 93.3,
+      "pypi_score": 0.0,
+      "total_score": 56.7,
+      "quadrant": "Trial"
+    },
+    {
+      "tool": "duckdb",
+      "category": "processamento",
+      "job_mentions": 0.0,
+      "new_repos_ytd": 8744,
+      "downloads_last_month": 114514834.0,
+      "job_score": 0.0,
+      "github_score": 100.0,
+      "pypi_score": 100.0,
+      "total_score": 50.0,
+      "quadrant": "Trial"
+    },
+    {
+      "tool": "delta-lake",
+      "category": "storage",
+      "job_mentions": 24.0,
+      "new_repos_ytd": 2043,
+      "downloads_last_month": 0.0,
+      "job_score": 66.7,
+      "github_score": 60.0,
+      "pypi_score": 0.0,
+      "total_score": 48.4,
+      "quadrant": "Assess"
+    },
+    {
+      "tool": "dagster",
+      "category": "orquestração",
+      "job_mentions": 4.0,
+      "new_repos_ytd": 431,
+      "downloads_last_month": 10716267.0,
+      "job_score": 46.7,
+      "github_score": 40.0,
+      "pypi_score": 60.0,
+      "total_score": 48.4,
+      "quadrant": "Assess"
+    },
+    {
+      "tool": "polars",
+      "category": "processamento",
+      "job_mentions": 1.0,
+      "new_repos_ytd": 1062,
+      "downloads_last_month": 81110912.0,
+      "job_score": 26.7,
+      "github_score": 46.7,
+      "pypi_score": 93.3,
+      "total_score": 48.3,
+      "quadrant": "Assess"
+    },
+    {
+      "tool": "prefect",
+      "category": "orquestração",
+      "job_mentions": 1.0,
+      "new_repos_ytd": 280,
+      "downloads_last_month": 10603273.0,
+      "job_score": 26.7,
+      "github_score": 26.7,
+      "pypi_score": 53.3,
+      "total_score": 33.3,
+      "quadrant": "Assess"
+    },
+    {
+      "tool": "apache-iceberg",
+      "category": "storage",
+      "job_mentions": 4.0,
+      "new_repos_ytd": 305,
+      "downloads_last_month": 0.0,
+      "job_score": 46.7,
+      "github_score": 33.3,
+      "pypi_score": 0.0,
+      "total_score": 31.7,
+      "quadrant": "Assess"
+    },
+    {
+      "tool": "airbyte",
+      "category": "ingestão",
+      "job_mentions": 3.0,
+      "new_repos_ytd": 72,
+      "downloads_last_month": 623831.0,
+      "job_score": 40.0,
+      "github_score": 13.3,
+      "pypi_score": 33.3,
+      "total_score": 31.6,
+      "quadrant": "Assess"
+    },
+    {
+      "tool": "great-expectations",
+      "category": "qualidade",
+      "job_mentions": 0.0,
+      "new_repos_ytd": 0,
+      "downloads_last_month": 19011628.0,
+      "job_score": 0.0,
+      "github_score": 0.0,
+      "pypi_score": 66.7,
+      "total_score": 16.7,
+      "quadrant": "Hold"
+    },
+    {
+      "tool": "dlt",
+      "category": "ingestão",
+      "job_mentions": 0.0,
+      "new_repos_ytd": 0,
+      "downloads_last_month": 6828888.0,
+      "job_score": 0.0,
+      "github_score": 0.0,
+      "pypi_score": 46.7,
+      "total_score": 11.7,
+      "quadrant": "Hold"
+    },
+    {
+      "tool": "kestra",
+      "category": "orquestração",
+      "job_mentions": 0.0,
+      "new_repos_ytd": 194,
+      "downloads_last_month": 0.0,
+      "job_score": 0.0,
+      "github_score": 20.0,
+      "pypi_score": 0.0,
+      "total_score": 5.0,
+      "quadrant": "Hold"
+    }
+  ]
+}
